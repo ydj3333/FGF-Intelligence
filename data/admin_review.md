@@ -1,6 +1,6 @@
 # FGF Intelligence — Admin Evidence Review
 
-Generated: 2026-12-14T17:54:11.283124+00:00
+Generated: 2026-12-21T09:29:31.632133+00:00
 
 ## Decision rule
 - Tier 1 changes require explicit admin confirmation of the exact proposition and proof.
@@ -26,4 +26,4 @@ For each item choose exactly one: CONFIRM → promote to the appropriate tier; R
 
 ## Review metadata
 Configured review interval: 21 days.
-Next scheduled review recorded by the learning state: 2027-01-04T03:15:22.844986+00:00
+Next scheduled review recorded by the learning state: 2027-01-11T03:58:20.352775+00:00
